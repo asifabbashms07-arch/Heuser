@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#171512">
+  <title>The Reading Vault — Open Library</title>
+  <link rel="stylesheet" href="/api/style.css">
+  <script src="/api/app.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <a class="brand" href="/">THE READING VAULT <span> / CS CRP</span></a>
+    <a class="back-link" href="/">← PROJECT ARCHIVE</a>
+  </header>
+  <main class="page">
+    <section class="intro">
+      <p class="kicker">A PUBLIC CATALOGUE · POWERED BY OPEN LIBRARY</p>
+      <h1>Find your next<br><em>good read.</em></h1>
+      <p class="description">Explore a living catalogue of books from around the world. Search by title, author, or subject and open a record to learn more.</p>
+    </section>
+
+    <form id="search-form" class="search-form">
+      <label class="sr-only" for="search-input">Search books</label>
+      <input id="search-input" type="search" placeholder="Try “design”, “history”, or an author…" autocomplete="off">
+      <button type="submit">SEARCH <span>↗</span></button>
+    </form>
+
+    <div class="results-heading">
+      <div><span class="kicker">THE COLLECTION</span><h2 id="results-title">A few places to begin</h2></div>
+      <span id="result-count" class="result-count"></span>
+    </div>
+
+    <div id="status" class="status" role="status" aria-live="polite">Loading books from Open Library…</div>
+    <section id="book-grid" class="book-grid" aria-label="Book search results"></section>
+
+    <footer><span>DATA SOURCE: OPEN LIBRARY SEARCH API</span><span>INDEPENDENTLY CURATED BY CURIOSITY</span></footer>
+  </main>
+
+  <dialog id="book-dialog" class="book-dialog">
+    <button id="close-dialog" class="close-dialog" aria-label="Close details">×</button>
+    <div id="dialog-content"></div>
+  </dialog>
+</body>
+</html>
