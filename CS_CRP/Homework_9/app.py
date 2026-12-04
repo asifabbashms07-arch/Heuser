@@ -2,7 +2,7 @@
 import os
 from pathlib import Path
 
-from flask import Flask, abort, send_from_directory
+from flask import Flask, redirect, send_from_directory
 
 BASE_DIR = Path(__file__).resolve().parent
 HOME_DIR = BASE_DIR / "home"
@@ -24,6 +24,10 @@ def home_assets(filename):
 
 
 @app.get("/game")
+def game_redirect():
+    return redirect("/game/")
+
+
 @app.get("/game/")
 def game():
     return send_from_directory(GAME_DIR, "index.html")
@@ -35,6 +39,10 @@ def game_assets(filename):
 
 
 @app.get("/portfolio")
+def portfolio_redirect():
+    return redirect("/portfolio/")
+
+
 @app.get("/portfolio/")
 def portfolio():
     return send_from_directory(PORTFOLIO_DIR, "index.html")
@@ -46,6 +54,10 @@ def portfolio_assets(filename):
 
 
 @app.get("/api")
+def reading_vault_redirect():
+    return redirect("/api/")
+
+
 @app.get("/api/")
 def reading_vault():
     return send_from_directory(API_DIR, "index.html")
