@@ -20,7 +20,7 @@ window.DIGITAL_OS_DATA = {
   homework7: {
     // Replace `url` with your live Homework 7 website URL (e.g. "../Homework_7/index.html" or "https://...")
     // and set `isPlaceholder: false` once connected.
-    url: "https://asifabbashms07-arch.github.io/Heuser/CS_CRP/Homework_6/",
+    url: "https://asifabbashms07-arch.github.io/Heuser/",
     isPlaceholder: false,
     placeholderLabel: "Open the live Homework 7 website",
     description:
